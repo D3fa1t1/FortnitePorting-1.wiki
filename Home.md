@@ -4,8 +4,13 @@
 
 # Shader
 
-<blockquote class="imgur-embed-pub" lang="en" data-id="a/whYqCDG"  ><a href="//imgur.com/a/whYqCDG">The FortnitePorting Shaders V0.04</a></blockquote>
-Contains All of the necessary effects for Fortnite's Character/Skin System
+[The Shader](https://imgur.com/a/whYqCDG)
+
+Contains All of the necessary effects for Fortnite's Character/Skin System which are
+
+* Clearcoat
+* Cloth Fuzz
+* Thinfilm
 
 The Fortnite Vertex Color Shader
 It hides unused Parts of the mesh by using The Vertex Colors of the imported mesh
