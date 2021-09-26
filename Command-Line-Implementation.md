@@ -1,4 +1,4 @@
-# FortnitePorting's C# Based Exporter using CUE4Parse can extract
+# The Exporter can Extract:
 
 ### Name or Cosmetic ID:
 
