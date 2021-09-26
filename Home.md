@@ -1,6 +1,10 @@
 # Usage
+The FortnitePorting Tool can be used in two Ways:
+1. Command line Exporting
+1. Exporting within Blender
 
-<EMPTY>
+
+
 
 # Shader
 
