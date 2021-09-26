@@ -1,6 +1,6 @@
 # Usage
 The FortnitePorting Tool can be used in two Ways:
-1. [Command line Exporting](https://github.com/D3fa1t1/FortnitePorting-1/wiki/Comman-Line-implementation)
+1. [Command line Exporting](Command Line implementation)
 1. [Exporting within Blender](127.000.01)
 
 
