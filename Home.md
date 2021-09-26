@@ -4,9 +4,7 @@
 
 # Shader
 
-[The Shader](https://imgur.com/a/whYqCDG)
-
-Contains All of the necessary effects for Fortnite's Character/Skin System which are
+[The Shader](https://imgur.com/a/whYqCDG) Contains All of the necessary effects for Fortnite's Character/Skin System which are
 
 * Clearcoat
 * Cloth Fuzz
